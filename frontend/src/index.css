@@ -1,0 +1,260 @@
+/* =========================== */
+/* Global Reset & Layout Setup */
+/* =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* =========================== */
+/* Navbar Styling */
+/* =========================== */
+.navbar {
+  background: #ffffff;
+  padding: 15px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #4f46e5;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: #fff !important;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.btn-outline {
+  border: 1px solid #4f46e5;
+  padding: 8px 18px;
+  border-radius: 6px;
+  color: #4f46e5 !important;
+  text-decoration: none;
+  font-size: 15px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn-primary.full {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* =========================== */
+/* Signup / Login Form */
+/* =========================== */
+.form-container {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 3px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form-container h1 {
+  margin-bottom: 22px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* =========================== */
+/* Events List */
+/* =========================== */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.event-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.event-body {
+  padding: 18px;
+}
+
+.event-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.event-location,
+.event-date {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* =========================== */
+/* Event Details Page */
+/* =========================== */
+
+.event-details {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.event-header {
+  margin-bottom: 25px;
+}
+
+.details-sub {
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.desc {
+  margin-top: 10px;
+  color: #444;
+}
+
+.seats-section {
+  margin-top: 25px;
+}
+
+.booking-summary {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.total-amt {
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+/* =========================== */
+/* Seat Grid */
+/* =========================== */
+
+.seat-grid {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: inline-block;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.row-label {
+  width: 30px;
+  font-weight: bold;
+}
+
+.seat-row-box {
+  display: flex;
+  gap: 8px;
+}
+
+.seat {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.seat.available {
+  background: #e5e7eb;
+}
+
+.seat.selected {
+  background: #4f46e5;
+  color: white;
+}
+
+.seat.booked {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.screen-note {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #777;
+  text-align: center;
+}
